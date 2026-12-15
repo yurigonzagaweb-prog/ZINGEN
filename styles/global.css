@@ -1,0 +1,107 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    
+    /*remove qualquer efeito das fontes*/
+    font: inherit;
+
+
+    /*deixam as fontes mais sutis*/
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+    --background-color: #09090B;
+    --surface-color: #18181B;
+    --stroke-color: #27272A;
+
+    /*Cor dos textos*/
+    --text-color-secondary: #A1A1AA;
+    --text-color-primary: #F4F4F5;
+
+    --brand-color-secondary: #FC4A1A;
+    --brand-color-primary: #F7B733;
+
+
+    /*Cor degradê*/
+     --brand-gradient: linear-gradient(
+         90deg,
+        #FC4A1A,
+        #F7B733
+    );
+
+
+    /*font weight*/
+    --ff-sans: "Inter", sans-serif;
+    --fw-base: 400;
+    --fw-md: 500;
+    --fw-bold: 800;
+
+    /*font size*/
+    --fs-sm: .875rem;
+    --fs-base: 1rem;
+    --fs-2xl: 2.5rem;
+    --fs-xl: 1.5rem;
+    --fs-lg: 1.25rem;
+
+
+}
+
+html {
+    font-family: var(--ff-sans);
+    font-weight: var(--fw-base);
+    font-size: var(--fs-base);
+    line-height: 1.6;
+    color: var(--text-color-primary);
+}
+
+
+body {
+    background-color: var(--background-color);
+}
+
+h1, h2, h3 {
+    font-weight: var(--fw-bold);
+    letter-spacing: -0.04em;
+    color: var(--text-color-primary);
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: var(--fs-2xl);
+}
+
+h2 {
+    font-size: var(--fs-xl);
+}
+
+h3 {
+    font-size: var(--fs-lg);
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul [role="list"] {
+    list-style: none;
+}
+
+@media (width >= 80em) {
+    :root {
+     --fs-2xl: 4rem;   
+     --fs-xl: 3rem;
+     --fs-lg: 2rem;
+    }
+
+}
+
