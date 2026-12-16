@@ -108,11 +108,11 @@ ul [role="list"] {
     list-style: none;
 }
 
-@media (width >= 80em) {
+@media (width >= 90em) {
     :root {
-     --fs-2xl: 4rem;   
-     --fs-xl: 3rem;
      --fs-lg: 2rem;
+     --fs-xl: 3rem;
+     --fs-2xl: 4rem;   
 
      --py-base: 1.5rem;
      --py-lg: 2.5rem;
