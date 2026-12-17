@@ -26,6 +26,10 @@
 @media (width >= 80em) {
   #hero {
     text-align: center;
+    
+    background: url(../assets/bg-hero-desktop.svg) no-repeat bottom center/contain;
+    
+    padding-bottom: 15rem;
      
     & img[src*="music"] {
         width: 25.75rem;
