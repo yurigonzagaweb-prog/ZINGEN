@@ -27,7 +27,7 @@
     display: none;
 }
 
-.even-column {
+.even-columns {
     display: grid;
     gap: 1rem;
 }
@@ -55,7 +55,7 @@
 
 @media (width >= 80em) {
     .container {
-        --max-width: 90rem;
+        --max-width: 80rem;
         
     }
 
@@ -63,7 +63,7 @@
     display: initial;
     }
 
-    .even-column {
+    .even-columns {
         grid-auto-flow: column;
         grid-auto-columns: 1fr;
     }

@@ -1,6 +1,6 @@
 #hero {
     text-align: center;
-
+    
     & img[src*="music"] {
         width: 12.875rem;
     }
