@@ -3,6 +3,33 @@
     background: url(../assets/bg-hero-mobile.svg) top/cover;
 }
 
+section {
+    & header {
+        & strong {
+            display: block;
+            font: var(--fw-md) var(--fs-sm)/100% var(--ff-sans);
+            color: var(--brand-color-primary);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+
+        }
+
+        & h2 {
+            margin-top: .5rem;
+            color: var(--text-color-primary);
+            letter-spacing: -0.04em;
+        }
+
+    }
+
+    & p {
+            margin-top: .5rem;
+            font: var(--fw-base) var(--fs-base)/160% var(--ff-sans);
+            color: var(--text-color-secondary);
+        }
+
+}
+
 
 
 @media (width >= 80em) {
