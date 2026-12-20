@@ -56,7 +56,7 @@
     &::before {
         content: "";
 
-        inset: .09375rem;
+        inset: 1px;
         border-radius: inherit;
         background-color: var(--bg-color);
         position: absolute;

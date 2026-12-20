@@ -6,14 +6,12 @@
 
     & h3 {
         margin-top: 1rem;
-        /*font: var(--fw-bold) var(--fs-xl)/120% var(--ff-sans);*/
         letter-spacing: -0.04rem;
         color: var(--text-color-primary);
     }
 
     & p {
         margin-top: 1rem;
-        /*font: var(--fw-base) var(--fs-base)/160% var(--ff-sans);*/
         color: var(--text-color-secondary);
     }
 }
@@ -27,15 +25,3 @@
     
 }
 
-/*@media (width >= 80em) {
-    .card {
-        & h3 {
-        margin-top: 1rem;
-        font: var(--fw-bold) 2rem/120% var(--ff-sans);
-        letter-spacing: -0.04rem;
-        color: var(--text-color-primary);
-        }
-
-    }
-    
-}
