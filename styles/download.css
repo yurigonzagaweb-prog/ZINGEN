@@ -1,4 +1,7 @@
 #download {
+
+    overflow-x: clip;
+    
     .card {
      padding: 3rem 1.5rem 15rem;
      position: relative;
